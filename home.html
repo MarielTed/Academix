@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta class="viewport" content="width=device-width,initial-scale=1.0">
+    <title>ACADEMIX</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+     }
+
+        .navbar {
+             display: flex;
+             justify-content: space-between; 
+             align-items: center;
+             background-color: #052659; 
+             padding: 15px 50px; 
+             height: 9vh ;
+     }
+
+        .navbar .logo {
+             font-size: 30px;
+             font-weight: bold;
+             color: white;
+             font-family: 'Times New Roman', Times;
+             margin-left: 30px;
+     }
+
+        .navbar .nav-links {
+             display: flex;
+             gap: 20px; 
+             font-size: 20px ;
+             font-family: 'Times New Roman', Times;
+             margin-right: 18px;
+     }
+
+        .navbar .nav-links a {
+             text-decoration: none;
+             color: white;
+             padding: 0px 0px;
+             background-color: #052659;
+             border-radius: 5px;
+             transition: 0.3s;
+     }
+
+        .navbar .nav-links a:hover {
+             background-color: #284c7a; 
+     }
+
+        .head-acad a {
+             font-size: 200%;
+             color: #fff;
+             font-family: serif;
+     }
+
+        .head-acad a {
+             text-decoration: none;
+     }
+
+        .head {
+             border: 0cap;
+             background-color: #0008B0;
+             display: flex;
+             padding: 1% 4%;
+             justify-content: space-between;
+             align-items: center;
+     }
+
+        .text-top {
+             text-align: center;
+             font-size: 30px ;
+             margin-top: 40px;
+     }
+
+
+        .info {
+             text-align: center;
+             margin-top: 60px ;
+             margin-left: auto;
+             margin-right: auto;
+             display: block;
+             width: 70%;
+             font-family: 'Times New Roman', Times, serif;
+             font-weight: bolder;
+     }
+
+        .nivinfo p {
+             font-size: 18px;
+             letter-spacing: 1.5px;
+     }
+
+        .nivinfo-top {
+             color: #000000;
+             font-size: 50px;
+             letter-spacing: 2px;
+             text-align: center;
+     }
+
+        .container {
+             font-family: 'Times New Roman', Times, serif;
+             color: #fff;
+             margin-bottom: 80px;
+     }
+
+        .wrapper {
+             padding: 10px 10%;
+     }
+
+        .card-area {
+             display: grid;
+             margin-top: 50px;
+             grid-gap: 30px;
+             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) ;
+     }
+
+        .card {
+             position: relative;
+             border-radius: 10px;
+             box-shadow: 5px 5px 15px rgba(25, 25, 25, 0.5);
+             overflow: hidden;
+     }
+
+        .card img {
+             height: 350px;
+             width: 100%;
+             display: block;
+             border-radius: 10px;
+             transition: transform 0.5s;
+     }
+
+        .overlay {
+             height: 0;
+             width: 100%;
+             position: absolute;
+             display: flex;
+             overflow: hidden;
+             align-items: center;
+             justify-content: center;
+             flex-direction: column;
+             left: 0;
+             bottom: 0;
+             border-radius: 10px;
+             background: linear-gradient(transparent,#1c1c1c 85%);
+             padding: 0 50px;
+             text-align: center;
+             font-size: 14px;
+             transition: height 0.5s;
+     }
+        .overlay p {
+             letter-spacing: 2px;
+     }
+
+        .overlay h3 {
+             margin-top: 55%;
+             margin-top: 5px;
+             font-size: 30px;
+             font-weight: 500;
+             letter-spacing: 2px;
+     }
+
+        .overlay a {
+             margin-top: 10px;
+             font-size: 14px;
+             text-decoration: none;
+             font-weight: 500;
+             color: #054ea1;
+             background: #fff;
+             border-radius: 50px;
+             text-align: center;
+             padding: 5px 15px;
+             letter-spacing: 2px;
+     }
+
+        .card:hover img{
+             transform: scale(1.2);
+     }
+
+        .card:hover .overlay {
+             height: 100%;
+     } 
+
+        .hero-section {
+             position: relative;
+             width: 100%;
+             height: 60vh; 
+             background: url('AT WORK.jpg') no-repeat center center/cover;
+     }
+
+        .hero-section::before {
+             content: "";
+             position: absolute;
+             top: 0;
+             left: 0;
+             width: 100%;
+             height: 60vh;
+             background: rgba(0, 0, 0, 0.5); 
+     }
+
+        .hero-text {
+             position: absolute;
+             top: 50%;
+             left: 50%;
+             transform: translate(-50%, -50%);
+             text-align: center;
+             color: white; 
+             font-size: 2rem; 
+             font-family: 'Times New Roman', Times ;  
+             width: 80%;     
+     }
+
+        .hero-text p { 
+             margin-top: 10px;
+        }
+
+        .indigo-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #052659; 
+            color: white;
+            padding: 60px;
+            position:relative ;
+            margin: 50px 0;
+            margin-bottom: 300px;
+      }
+
+        .indigo-container {
+             width: 100%;
+             max-width: 1200px;
+             display: flex;
+             align-items: center;
+             position: relative;
+             overflow: visible;
+     }
+
+        .text-content {
+            flex: 1;
+            padding: 20px;
+            max-width: 60%;
+     }
+
+        .text-content h2 {
+           font-size: 3rem;
+           font-family: 'Times New Roman';    
+           margin-bottom: 15px;
+           text-align: left;
+     }
+
+        .text-content p{
+           font-size: 1.5rem;
+           font-family: Times;
+     }  
+
+        .image-content {
+            position: absolute;
+            top: 80px; 
+            right: -15%;
+            
+     }
+
+       .image-content img {
+            width: auto; 
+            height: 400px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+     }
+
+      .contact-section {
+           background: #052659; 
+           color: white; 
+           padding: 50px 0;
+           text-align: center;
+    } 
+
+        .contact-container {
+           max-width: 800px;
+           margin: auto;
+    }
+
+        .contact-section h2 {
+           font-size: 32px;
+           margin-bottom: 15px;
+    }
+
+        .contact-section p {
+           font-size: 18px;
+           line-height: 1.6;
+    }
+
+        .contact-info {
+           margin-top: 20px;
+    } 
+
+        .contact-info a {
+            color: #ffcc00; 
+            text-decoration: none;
+            font-weight: bold;
+    } 
+
+         .contact-info a:hover {
+           text-decoration: underline;
+    }   
+
+         .website-section {
+           display: flex;
+           align-items: center;
+           justify-content: center;
+           gap: 60px;
+           padding: 50px;
+           max-width: 1300px;
+           margin: auto;
+    }
+
+    .images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px;
+}
+
+.images img:nth-child(1) {
+    width: 300px;
+    height: 350px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+
+.images img:nth-child(1):hover {
+    width: 400px;
+    height: 450px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+.images img:nth-child(4) {
+    width: 300px;
+    height: 350px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+.images img:nth-child(4):hover {
+    width: 400px;
+    height: 450px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+
+.images img:nth-child(2){
+    margin-top: 20px;
+    width: 299px;
+    height: 310px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+
+.images img:nth-child(2):hover{
+    width: 399px;
+    height: 410px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+
+.images img:nth-child(3){
+    margin-top: 20px;
+    width: 299px;
+    height: 310px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+
+.images img:nth-child(3):hover{
+    width: 399px;
+    height: 410px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+.images img {
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+         .website-content {
+           max-width: 500px;
+    }
+
+         .website-content h2 {
+           font-size: 32px;
+           margin-bottom: 10px;
+    }
+
+         .website-content p {
+           font-size: 24px;
+           line-height: 1.5;
+           color: #333;
+    }
+    .navbar .nav-links a p {
+            text-shadow: 0px 0px 5px  #fff;
+        }
+
+        .scroll-btn {
+            position: fixed;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+            display: none;
+        }
+
+        #scrollUp {
+            bottom: 80px;
+            background: #006fe5; 
+        }
+
+        #scrollDown {
+            bottom: 20px;
+            background: #006fe5; 
+        }
+
+        .scroll-btn:hover {
+            opacity: 0.8;
+        }
+        
+    </style>
+    </head>
+    <body>
+
+        <div class="navbar">
+          <a href="/Home/home.html"><div class="logo">ACADEMIX</div></a> 
+            <div class="nav-links">
+                <a href="#"><p>Home</p></a>
+                <a href="/Courses/courses.html">Courses</a>
+                <a href="/Schools/schools.html">Schools</a>
+                <a href="/Scholarship/scholarships.html">Scholarships</a>
+                <a href="/About us/aboutus.html">About Us</a>
+            </div>
+        </div>
+
+        <button id="scrollDown" class="scroll-btn">⬇</button>
+        
+        <div class="hero-section">
+            <div class="hero-text">
+                <h1>The First Step to Your Bright Tech Career Starts Here</h1>
+                <p>Explore Our Website Now!</p>
+            </div>
+        </div>
+                          
+           <section class="info">
+                <div class = "nivinfo">
+                  <h1 class = "nivinfo-top"> Find the Perfect Scholarships, Courses, and Schools for Your Journey. </h1>
+                </div>
+            </section>
+
+            <div class="container">
+              <div class="wrapper">
+                <div class="card-area">
+                  <div class="card">
+                    <img src="Mais de 450 cursos online gratuitos das melhores universidades do mundo!.jpg">
+                    <div class="overlay">
+                      <h3>School</h3>
+                      <p>Explore Different University around NCR for ICT Graduates</p>
+                      <a href="/Schools/schools.html">Explore</a>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <img src= "_Создание автоматизированной системы прогрева клиентов_ пошаговое руководство_.jpg">
+                    <div class="overlay">
+                      <h3>Courses</h3>
+                      <p>Explore Various Courses for ICT Graduates</p>
+                      <a href="/Courses/courses.html">Explore</a>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <img src="maya alatorre.jpg">
+                    <div class="overlay">
+                      <h3>Scholarship</h3>
+                      <p>Scholarship Opportunities for our ICT Graduates</p>
+                      <a href="/Scholarship/scholarships.html">Explore</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <section class="indigo-section">
+               <div class="indigo-container">    
+                
+                <button id="scrollDown" class="scroll-btn">⬇</button>
+
+                   <div class="text-content">
+                       <h2>Welcome to ACADEMIX!</h2>
+                       <p>We're here to guide you on your journey to success, helping you discover the perfect course for your dream career, 
+                         the best schools to attend, and scholarships to support you financially. Your future starts here!</p>
+                   </div>
+                   <div class="image-content">
+                       <img src="Free Photo _ Student online cute girl in glasses and sweater studying on computer thinking and listening.jpg" alt="studying">
+                   </div>
+               </div>
+           </section>
+
+           <section class="website-section">
+            <div class="images">
+                <img src="Give us a job_ How graduates can stand out from the crowd.jpg" alt="images 1" >
+                <img src="XfKUhBk8.jpg" alt="images 2">
+                <img src="Download premium image of Business Colleagues Together Teamwork Working Office about office people computer, work team, action plan, office, and summary 1025.jpg" alt="images 3t">
+                <img src="Why you should choose an International Foundation Programme (IFP).jpg" alt="images 4">
+            </div>
+            <div class="website-content">
+                <h2>Our Website</h2>
+                <p>We offer you the most trusted, reliable, and well-researched information to serve
+                   as a strong foundation for your decisions. Our goal is to provide valuable insights,
+                    resources, and guidance to support your academic journey, career aspirations, and personal growth.</p>
+            </div>
+           </section>
+
+           <button id="scrollUp" class="scroll-btn">⬆</button>
+
+           <section class="contact-section">
+               <div class="contact-container">
+                   <h2>Contact Us</h2>
+                   <p>If you have any concerns or need assistance, you can reach out to us through the following channels:</p>
+                   
+                   <div class="contact-info">
+                       <p>📩 <strong>Email:</strong> <a href="mailto:academix82@gmail.com">academix82@gmail.com</a></p>
+                       <p>📞 <strong>Phone:</strong> <a href="tel:09687545902">0968 754 5902</a></p>
+                   </div>
+               </div>
+               </section>
+            
+               <script>
+                const scrollUpBtn = document.getElementById("scrollUp");
+                const scrollDownBtn = document.getElementById("scrollDown");
+        
+                // Show/hide buttons on scroll
+                window.addEventListener("scroll", function() {
+                    if (window.scrollY > 100) {
+                        scrollUpBtn.style.display = "flex";
+                    } else {
+                        scrollUpBtn.style.display = "none";
+                    }
+        
+                    if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 100) {
+                        scrollDownBtn.style.display = "none";
+                    } else {
+                        scrollDownBtn.style.display = "flex";
+                    }
+                });
+        
+                // Scroll down smoothly
+                scrollDownBtn.addEventListener("click", function() {
+                    window.scrollBy({ top: 500, behavior: "smooth" });
+                });
+        
+                // Scroll up smoothly
+                scrollUpBtn.addEventListener("click", function() {
+                    window.scrollBy({ top: -500, behavior: "smooth" });
+                });
+            </script>
+            
+            </body>
+            </html>
